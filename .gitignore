@@ -1,0 +1,51 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+training_log.txt
+
+# Model files
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.model
+
+# Dataset folders
+data/
+*.csv
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Build files
+build/
+dist/
+*.egg-info/

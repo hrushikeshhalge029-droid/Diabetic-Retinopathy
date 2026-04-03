@@ -1,0 +1,10 @@
+torch>=2.0.0
+torchvision>=0.15.0
+streamlit>=1.30.0
+transformers>=4.36.0
+einops
+Pillow>=10.0.0
+python-dotenv
+matplotlib
+scikit-learn
+tqdm
